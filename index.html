@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Wisata Jawa Tengah</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    body{
+      background-color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    /* HERO */
+    .hero{
+      background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('hero-bg.jpg');
+
+      background-size: cover;
+      background-position: center;
+
+      padding: 120px 20px;
+    }
+
+    .hero h1{
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .hero p{
+      font-size: 20px;
+    }
+
+    /* CARD */
+    .card{
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card:hover{
+      transform: scale(1.03);
+    }
+
+    .card img{
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-title{
+      font-weight: bold;
+      color: #0d6efd;
+    }
+
+    /* MODAL */
+    .modal-content{
+      border-radius: 15px;
+    }
+
+    .modal-header{
+      background-color: #0d6efd;
+      color: white;
+    }
+
+    .detail-item{
+      margin-bottom: 20px;
+    }
+
+    .detail-item strong{
+      color: #0d6efd;
+      font-size: 18px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">
+      Wisata Jawa Tengah
+    </a>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center text-white">
+
+  <h1>Jelajahi Wisata Jawa Tengah/h1>
+
+  <p>
+    Wisata alam, rekreasi,
+    dan tempat hits di Jawa Tengah
+  </p>
+
+</section>
+
+<!-- DESTINASI -->
+<div class="container mt-5">
+
+  <h2 class="text-center mb-5">
+    Destinasi Wisata Populer
+  </h2>
+
+  <div class="row">
+
+    <!-- Pantai Kebumen -->
+    <div class="col-md-4 mb-4">
+
+      <div class="card h-100"
+      data-bs-toggle="modal"
+      data-bs-target="#modalOPantaikebumen">
+
+        <img src="pantai.jpg"
+        class="card-img-top"
+        alt="Pantai Kebumen">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            Pantai Kebumen
+          </h5>
+
+          <p class="card-text">
+            Tempat wisata laut
+            dengan pemandangan birunya laut dan beragam hewan laut di dalamnya
+            dan lebatnya angin yang membuat terasa sejuk.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- GUNUNG SLAMET-->
+    <div class="col-md-4 mb-4">
+
+      <div class="card h-100"
+      data-bs-toggle="modal"
+      data-bs-target="#modalGunungSlamet">
+
+        <img src="gunung.jpg"
+        class="card-img-top"
+        alt="Gunung Slamet">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            Gunung Slamet
+          </h5>
+
+          <p class="card-text">
+            Pegunungan
+            pemandangan dengan banyak pepohonan hijau & jalan tanah, banyak bebatuan tetapi banyak sekali peminat untuk mendaki gunung ini
+            dan biasanya mereka tertarik karena pemandangan saat sampai puncak sangat indah.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- THE LAWU PARK -->
+    <div class="col-md-4 mb-4">
+
+      <div class="card h-100"
+      data-bs-toggle="modal"
+      data-bs-target="#modalDTheLawuPark">
+
+        <img src="agro.jpg"
+        class="card-img-top"
+        alt="The Lawu Park">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            The Lawu Park
+          </h5>
+
+          <p class="card-text">
+            Tempat wisata alam
+            dengan kegunaan sebagai outbound, staycation di lereng gunung lawu
+            dan wahana populer di tempat ini yaitu wahana bersalju, area bermain anak, taman & spot foto
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MODAL PANTAI KEBUMEN -->
+<div class="modal fade" id="modalOPantaiKebumen" tabindex="-1">
+
+  <div class="modal-dialog modal-lg">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">
+          PANTAI KEBUMEN
+        </h5>
+
+        <button type="button"
+        class="btn-close btn-close-white"
+        data-bs-dismiss="modal"></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <div class="detail-item">
+
+          <strong>Latar Belakang:</strong>
+
+          <p>
+            Pantai Kebumen ini merupakan wahana lautan 
+            terkenal di daerah Jawa Tengah
+            memiliki ciri khas air laut jernih, dikelilingi perbukitan & pasir putih
+            dan salah satu objek wisata yang dikunjungi banyak orang.
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Lokasi:</strong>
+
+          <p>
+            Desa Karangduwur, Kebumen,
+            Jawa Tengah
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Kelebihan:</strong>
+
+          <ul>
+            <li>Cocok untuk wisata keluarga.</li>
+            <li>Area luas dan nyaman.</li>
+            <li>Tersedia tempat bersantai.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Hal Penting:</strong>
+
+          <ul>
+            <li>Gunakan pakaian santai & nyaman.</li>
+            <li>Jaga barang bawaan pribadi.</li>
+            <li>Jangan bermain di area tengah pantai.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Harga Tiket:</strong>
+
+          <p>
+            Sekitar Rp20.000 - Rp25.000 per orang.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- GUNUNG SLAMET -->
+<div class="modal fade" id="modalGunungSlamet" tabindex="-1">
+
+  <div class="modal-dialog modal-lg">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">
+          Gunung Slamet
+        </h5>
+
+        <button type="button"
+        class="btn-close btn-close-white"
+        data-bs-dismiss="modal"></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <div class="detail-item">
+
+          <strong>Latar Belakang:</strong>
+
+          <p>
+            Gunung Slamet merupakan wisata alam
+            yang termasuk ke dalam gunung tertinggi di Jawa Tengah
+            pepohonan hijau asri & puncak yang berpasir
+            menjadikan gunung ini diminati untuk hikking.
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Lokasi:</strong>
+
+          <p>
+            Purbalingga, Purbalingga,
+            Jawa Tengah.
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Kelebihan:</strong>
+
+          <ul>
+            <li>Pemandangan alam indah.</li>
+            <li>Udara sangat sejuk.</li>
+            <li>Banyak spot foto menarik.</li>
+            <li>Cocok untuk wisata alam.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Hal Penting:</strong>
+
+          <ul>
+            <li>Gunakan kelengkapan sesuai ajuran.</li>
+            <li>Mengikuti arahan yang sudah dibuat.</li>
+            <li>Jaga kebersihan area wisata.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Harga Tiket:</strong>
+
+          <p>
+            Sekitar Rp25.000 per orang.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- THE LAWU PARK -->
+<div class="modal fade" id="modalTheLawuPark" tabindex="-1">
+
+  <div class="modal-dialog modal-lg">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">
+          The Lawu Park
+        </h5>
+
+        <button type="button"
+        class="btn-close btn-close-white"
+        data-bs-dismiss="modal"></button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <div class="detail-item">
+
+          <strong>Latar Belakang:</strong>
+
+          <p>
+            The Lawu Park merupakan tempat wisata hits
+            di Karanganyar dengan konsep alam,
+            taman bermain & outbound, dan berbagai spot foto
+            instagramable.
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Lokasi:</strong>
+
+          <p>
+            Gondosuli, Tawamangu,
+            Karanganyar, Jawa Tengah.
+          </p>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Kelebihan:</strong>
+
+          <ul>
+            <li>Spot foto sangat menarik.</li>
+            <li>Tempat bermain anak.</li>
+            <li>Cocok untuk bersantai.</li>
+            <li>Banyak tempat penginapan.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Hal Penting:</strong>
+
+          <ul>
+            <li>Datang saat cuaca cerah.</li>
+            <li>Gunakan pakaian ketika ingin berenang.</li>
+            <li>Jaga kebersihan tempat wisata.</li>
+          </ul>
+
+        </div>
+
+        <div class="detail-item">
+
+          <strong>Harga Tiket:</strong>
+
+          <p>
+            Sekitar Rp20.000 per orang.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+  © 2026 Wisata Jawa Tengah
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
